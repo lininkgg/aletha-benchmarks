@@ -1,0 +1,86 @@
+{
+  "benchmark": "LoCoMo (snap-research/locomo, locomo10.json)",
+  "date": "2026-12-07",
+  "conversations": [
+    "conv-26",
+    "conv-30",
+    "conv-41",
+    "conv-42",
+    "conv-43",
+    "conv-44",
+    "conv-47",
+    "conv-48",
+    "conv-49",
+    "conv-50"
+  ],
+  "questions": 1540,
+  "categories_evaluated": "1-4 (adversarial category 5 excluded per standard protocol)",
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0,
+  "judge": "Mem0 arXiv:2504.19413 Appendix A verbatim (gpt-4o-mini, temp=0, json label)",
+  "aletha_accuracy_mem0_verbatim_judge": {
+    "single-hop": 72.65,
+    "multi-hop": 61.7,
+    "temporal": 71.03,
+    "open-domain": 44.79,
+    "all": 68.57
+  },
+  "baselines_same_run_aletha_budget": {
+    "recent_in_aletha_token_budget": 6.8,
+    "no_memory": 0.6
+  },
+  "tokens_per_question": {
+    "aletha_memory_tokens_est": 889,
+    "aletha_total_input_tokens": 979,
+    "recent_total_input_tokens": 746,
+    "none_total_input_tokens": 60
+  },
+  "reference_baselines_arxiv_2504_19413_aligned_by_cat_id": {
+    "source": "Chhikara et al., arXiv:2504.19413v1 (Apr 2025), Tables 1-2, gpt-4o-mini",
+    "category_id_alignment_note": "Table 1 in arXiv:2504.19413 permutes headers for cat 1 (Multi-Hop, n=282), cat 3 (Open-Domain, n=96), and cat 4 (Single-Hop, n=841). Values below are aligned by true locomo10.json category IDs and verified to 0.00% against Table 2 overall scores.",
+    "full_context_ceiling": {
+      "all": 72.9,
+      "memory_tokens": 26031
+    },
+    "mem0_graph": {
+      "single-hop": 75.71,
+      "multi-hop": 65.71,
+      "temporal": 58.13,
+      "open-domain": 47.19,
+      "all": 68.44,
+      "memory_tokens": 3616
+    },
+    "mem0": {
+      "single-hop": 72.93,
+      "multi-hop": 67.13,
+      "temporal": 55.51,
+      "open-domain": 51.15,
+      "all": 66.88,
+      "memory_tokens": 1764
+    },
+    "zep": {
+      "single-hop": 76.6,
+      "multi-hop": 61.7,
+      "temporal": 49.31,
+      "open-domain": 41.35,
+      "all": 65.99,
+      "memory_tokens": 3911
+    },
+    "langmem": {
+      "single-hop": 71.12,
+      "multi-hop": 62.23,
+      "temporal": 23.43,
+      "open-domain": 47.92,
+      "all": 58.1,
+      "memory_tokens": 127
+    },
+    "openai_memory": {
+      "single-hop": 62.29,
+      "multi-hop": 63.79,
+      "temporal": 21.71,
+      "open-domain": 42.92,
+      "all": 52.9,
+      "memory_tokens": 4437
+    }
+  }
+}
